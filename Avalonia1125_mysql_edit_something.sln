@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Avalonia1125_mysql_edit_something", "Avalonia1125_mysql_edit_something\Avalonia1125_mysql_edit_something.csproj", "{1667FF81-6A3D-4C2F-B7B1-8C055981B37D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1667FF81-6A3D-4C2F-B7B1-8C055981B37D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1667FF81-6A3D-4C2F-B7B1-8C055981B37D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1667FF81-6A3D-4C2F-B7B1-8C055981B37D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1667FF81-6A3D-4C2F-B7B1-8C055981B37D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
