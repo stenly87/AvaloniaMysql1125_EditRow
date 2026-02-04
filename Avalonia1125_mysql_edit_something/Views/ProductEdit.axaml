@@ -1,0 +1,28 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:viewModels="clr-namespace:Avalonia1125_mysql_edit_something.ViewModels"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="Avalonia1125_mysql_edit_something.Views.ProductEdit"
+        x:DataType="viewModels:ProductEditViewModel"
+        Title="ProductEdit">
+    <Window.DataContext>
+        <viewModels:ProductEditViewModel/>
+    </Window.DataContext>
+    <StackPanel>
+        <StackPanel DataContext="{Binding Product}">
+            <TextBlock Text="Наименование"/>
+            <TextBox Text="{Binding Title}" />
+            <TextBlock Text="Цена"/>
+            <TextBox Text="{Binding Price}" />
+            <TextBlock Text="Кол-во"/>
+            <TextBox Text="{Binding Count}" />
+        </StackPanel>
+        <TextBlock Text="Поставщик"/>
+        <ComboBox ItemsSource="{Binding Suppliers}" SelectedItem="{Binding SelectedSupplier}" DisplayMemberBinding="{Binding Title}" />
+        <TextBlock Text="Категория"/>
+        <ComboBox  ItemsSource="{Binding Categories}" SelectedItem="{Binding SelectedCategory}" DisplayMemberBinding="{Binding Title}"/>
+        <Button Content="Сохранить" Command="{Binding SaveCommand}"/>
+    </StackPanel>
+</Window>
